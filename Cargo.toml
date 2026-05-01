@@ -1,0 +1,11 @@
+[package]
+name = "toy-payments"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+csv = "1.4.0"
+rust_decimal = "1.41.0"
+serde = { version = "1.0.228", features = ["derive"] }
+sqlx = "0.8.6"
+thiserror = "2.0.18"
