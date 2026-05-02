@@ -1,0 +1,38 @@
+{
+  "db_name": "SQLite",
+  "query": "SELECT id as \"id: u32\", status as \"status: _\", client as \"client: u16\", amount as \"amount: _\" FROM transactions WHERE id = ?",
+  "describe": {
+    "columns": [
+      {
+        "name": "id: u32",
+        "ordinal": 0,
+        "type_info": "Integer"
+      },
+      {
+        "name": "status: _",
+        "ordinal": 1,
+        "type_info": "Text"
+      },
+      {
+        "name": "client: u16",
+        "ordinal": 2,
+        "type_info": "Integer"
+      },
+      {
+        "name": "amount: _",
+        "ordinal": 3,
+        "type_info": "Text"
+      }
+    ],
+    "parameters": {
+      "Right": 1
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "6c0d068aa68125bda9be209b0487792250863a7c73b68be432419673c4f23b41"
+}

@@ -5,7 +5,8 @@ edition = "2024"
 
 [dependencies]
 csv = "1.4.0"
-rust_decimal = "1.41.0"
+rust_decimal = { version = "1.41.0", features = ["serde-str"] }
 serde = { version = "1.0.228", features = ["derive"] }
-sqlx = "0.8.6"
+sqlx = { version = "0.8.6", features = ["macros", "migrate", "sqlite"] }
 thiserror = "2.0.18"
+tokio = { version = "1.52.1", features = ["macros", "rt"] }
